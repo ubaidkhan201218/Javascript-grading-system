@@ -30,4 +30,4 @@ Developer
 
 NextgenByUbaid
 
-Built with ❤️ by Ubaid Khan.
+Built with love by Ubaid Khan.
